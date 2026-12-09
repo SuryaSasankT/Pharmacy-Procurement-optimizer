@@ -1,0 +1,72 @@
+{
+  "headline": {
+    "data_source": "simulated",
+    "lost_units_change_pct": -21.502343978904193,
+    "total_cost_change_pct": -1.0715692967581458,
+    "fill_rate_in_shortage": {
+      "par_level": 0.21905677132117704,
+      "optimizer": 0.42437383677789
+    },
+    "risk_model_extra_lost_units_avoided_pct": 2.4122607317828337
+  },
+  "models": {
+    "risk": {
+      "test_rows": 4828,
+      "test_positive_rate": 0.04266777133388567,
+      "lightgbm_mean_predicted": 0.03449254554165548,
+      "lightgbm_brier": 0.03935682704510282,
+      "lightgbm_roc_auc": 0.8120171362794234,
+      "lightgbm_pr_auc": 0.20274399554287237,
+      "lightgbm_precision_top10pct": 0.2033195020746888,
+      "logistic_roc_auc": 0.7607705654258023,
+      "logistic_pr_auc": 0.11270562376729566,
+      "logistic_precision_top10pct": 0.14937759336099585,
+      "rule_roc_auc": 0.6036515945268094,
+      "rule_pr_auc": 0.05414273491500568,
+      "rule_precision_top10pct": 0.08921161825726141
+    },
+    "price": {
+      "mae_pct_lightgbm": 6.313527984797192,
+      "mae_pct_no_change": 6.317058739936736,
+      "big_moves_share": 0.12196969696969696,
+      "big_moves_direction_accuracy": 0.7375776397515528
+    },
+    "demand": {
+      "coverage_q10": 0.1024342105263158,
+      "coverage_q30": 0.2962938596491228,
+      "coverage_q50": 0.4955921052631579,
+      "mae_lightgbm_median": 52.07263731392706,
+      "pinball_q50_lightgbm": 26.03631865696353,
+      "coverage_q70": 0.6923245614035087,
+      "coverage_q90": 0.8979166666666667,
+      "mae_moving_avg_4w": 56.382077850877195,
+      "pinball_q50_moving_avg": 28.191038925438598
+    }
+  },
+  "settings": {
+    "seed": 7,
+    "risk_horizon": 8,
+    "plan_horizon": 8,
+    "test_weeks": 52,
+    "holding_rate_annual": 0.25,
+    "lost_sale_markup": 1.0,
+    "dispensing_margin": 0.3,
+    "critical_multiplier": 2.0,
+    "critical_classes": [
+      "oncology",
+      "cardiovascular",
+      "anti-infective"
+    ],
+    "salvage_fraction": 0.97,
+    "max_weeks_of_supply": 10.0,
+    "budget_multiplier": 1.5,
+    "n_scenarios": 30,
+    "quantiles": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ]
+  }
+}

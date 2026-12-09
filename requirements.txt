@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+lightgbm>=4.3
+ortools>=9.10
+matplotlib>=3.8
+streamlit>=1.40
+pytest>=8.0
